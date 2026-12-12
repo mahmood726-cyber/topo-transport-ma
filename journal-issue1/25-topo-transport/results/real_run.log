@@ -1,0 +1,14 @@
+6 pairs: ['dat.bangertdrowns2004:yearxlength', 'dat.kalaian1996:yearxhrs', 'dat.tannersmith2016:aget1xaget2', 'dat.tannersmith2016:aget1xpropmale', 'dat.tannersmith2016:aget2xpropmale', 'bcg_worked:ablatxlogbr']
+done dat.bangertdrowns2004:yearxlength
+done dat.kalaian1996:yearxhrs
+done dat.tannersmith2016:aget1xaget2
+done dat.tannersmith2016:aget1xpropmale
+done dat.tannersmith2016:aget2xpropmale
+done bcg_worked:ablatxlogbr
+                                 pair  n_rows  n_clusters  n_unique_points  n_h1  n_h1_confirmed   c_alpha  n_subpop  max_h1_persistence
+0   dat.bangertdrowns2004:yearxlength      46          46               39     5               0  0.077247         3            0.154494
+1            dat.kalaian1996:yearxhrs      65          65               27     3               0  0.055550         1            0.077046
+2     dat.tannersmith2016:aget1xaget2     113          17               20     0               0  0.000000         1            0.000000
+3  dat.tannersmith2016:aget1xpropmale     113          17               26     9               1  0.064476        25            0.152144
+4  dat.tannersmith2016:aget2xpropmale     113          17               26     7               0  0.139114         3            0.173301
+5              bcg_worked:ablatxlogbr      13          13               13     0               0  0.041982         1            0.000000

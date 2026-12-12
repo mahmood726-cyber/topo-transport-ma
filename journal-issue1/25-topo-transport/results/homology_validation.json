@@ -1,0 +1,79 @@
+{
+ "ripser": "0.6.15",
+ "persim": "0.4.3",
+ "gudhi": "BLOCKED: DLL load failed while importing _cubical_complex_ext: An Application Control policy has blocked this file.",
+ "random_clouds": {
+  "n_clouds": 120,
+  "n_mismatch_gt_1e-6": 0,
+  "max_abs_diff_H0": 1.1908117114600714e-07,
+  "max_abs_diff_H1": 1.1652485865099038e-07
+ },
+ "bottleneck_cross": {
+  "n_pairs": 100,
+  "max_abs_diff_vs_persim": 0.0
+ },
+ "shapes": {
+  "unit_square": {
+   "pkg_H1": [
+    [
+     1.0,
+     1.4142135623730951
+    ]
+   ],
+   "ripser_H1": [
+    [
+     1.0,
+     1.4142135381698608
+    ]
+   ],
+   "expected": [
+    1.0,
+    1.4142135623730951
+   ]
+  },
+  "circle": {
+   "expected_b1": 1,
+   "pkg_long_H1": 1,
+   "ripser_long_H1": 1,
+   "pkg_max_pers": 1.6273788950829886,
+   "ripser_max_pers": 1.6273788660764694
+  },
+  "noisy_circle": {
+   "expected_b1": 1,
+   "pkg_long_H1": 1,
+   "ripser_long_H1": 1,
+   "pkg_max_pers": 1.4694825933412303,
+   "ripser_max_pers": 1.469482570886612
+  },
+  "two_clusters": {
+   "expected_b0_between_scales": 2,
+   "pkg_n_H0_bars_death_gt_2": 1,
+   "ripser_n_H0_bars_death_gt_2": 1
+  },
+  "annulus": {
+   "expected_b1": 1,
+   "pkg_long_H1": 1,
+   "ripser_long_H1": 1
+  },
+  "torus_R3_n300": {
+   "expected_b1": 2,
+   "edge_cap": 1.5,
+   "pkg_n_H1_bars": 77,
+   "ripser_n_H1_bars": 77,
+   "pkg_bars_gt_25pct_of_max": 22,
+   "ripser_bars_gt_25pct_of_max": 22,
+   "pkg_top3_persistence": [
+    0.766115995264059,
+    0.6349678662729695,
+    0.6138855276136833
+   ],
+   "ripser_top3_persistence": [
+    0.7661160230636597,
+    0.6349678635597229,
+    0.6138855218887329
+   ],
+   "max_abs_diff_H1": 5.1995622252221096e-08,
+   "pkg_seconds": 46.0
+  }
+ }
+}

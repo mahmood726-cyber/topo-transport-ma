@@ -1,0 +1,450 @@
+{
+ "fasy2014": {
+  "doi": "10.1214/14-AOS1252",
+  "title": "Confidence sets for persistence diagrams",
+  "journal": "The Annals of Statistics",
+  "year": 2014,
+  "volume": "42",
+  "issue": "6",
+  "page": "2301-2339",
+  "authors": [
+   "Fasy BT",
+   "Lecci F",
+   "Rinaldo A",
+   "Wasserman L",
+   "Balakrishnan S",
+   "Singh A"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null,
+  "arxiv": {
+   "id": "1303.7117",
+   "title": "Confidence sets for persistence diagrams"
+  }
+ },
+ "edelsbrunner2002": {
+  "doi": "10.1007/s00454-002-2885-2",
+  "title": "Topological Persistence and Simplification",
+  "journal": "Discrete &amp; Computational Geometry",
+  "year": 2002,
+  "volume": "28",
+  "issue": "4",
+  "page": "511-533",
+  "authors": [
+   "Edelsbrunner ",
+   "Letscher ",
+   "Zomorodian "
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "carlsson2009": {
+  "doi": "10.1090/S0273-0979-09-01249-X",
+  "title": "Topology and data",
+  "journal": "Bulletin of the American Mathematical Society",
+  "year": 2009,
+  "volume": "46",
+  "issue": "2",
+  "page": "255-308",
+  "authors": [
+   "Carlsson G"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "chazal2021": {
+  "doi": "10.3389/frai.2021.667963",
+  "title": "An Introduction to Topological Data Analysis: Fundamental and Practical Aspects for Data Scientists",
+  "journal": "Frontiers in Artificial Intelligence",
+  "year": 2021,
+  "volume": "4",
+  "issue": null,
+  "page": null,
+  "authors": [
+   "Chazal F",
+   "Michel B"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "34661095"
+ },
+ "bauer2021": {
+  "doi": "10.1007/s41468-021-00071-5",
+  "title": "Ripser: efficient computation of Vietoris\u2013Rips persistence barcodes",
+  "journal": "Journal of Applied and Computational Topology",
+  "year": 2021,
+  "volume": "5",
+  "issue": "3",
+  "page": "391-423",
+  "authors": [
+   "Bauer U"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "tralie2018": {
+  "doi": "10.21105/joss.00925",
+  "title": "Ripser.py: A Lean Persistent Homology Library for Python",
+  "journal": "Journal of Open Source Software",
+  "year": 2018,
+  "volume": "3",
+  "issue": "29",
+  "page": "925",
+  "authors": [
+   "Tralie C",
+   "Saul N",
+   "Bar-On R"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "maria2014": {
+  "doi": "10.1007/978-3-662-44199-2_28",
+  "title": "The Gudhi Library: Simplicial Complexes and Persistent Homology",
+  "journal": "Lecture Notes in Computer Science",
+  "year": 2014,
+  "volume": null,
+  "issue": null,
+  "page": "167-174",
+  "authors": [
+   "Maria C",
+   "Boissonnat JD",
+   "Glisse M",
+   "Yvinec M"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "viechtbauer2010": {
+  "doi": "10.18637/jss.v036.i03",
+  "title": "Conducting Meta-Analyses in\n                    R\n                    with the\n                    metafor\n                    Package",
+  "journal": "Journal of Statistical Software",
+  "year": 2010,
+  "volume": "36",
+  "issue": "3",
+  "page": null,
+  "authors": [
+   "Viechtbauer W"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "morris2019": {
+  "doi": "10.1002/sim.8086",
+  "title": "Using simulation studies to evaluate statistical methods",
+  "journal": "Statistics in Medicine",
+  "year": 2019,
+  "volume": "38",
+  "issue": "11",
+  "page": "2074-2102",
+  "authors": [
+   "Morris TP",
+   "White IR",
+   "Crowther MJ"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "30652356"
+ },
+ "westreich2010": {
+  "doi": "10.1093/aje/kwp436",
+  "title": "Invited Commentary: Positivity in Practice",
+  "journal": "American Journal of Epidemiology",
+  "year": 2010,
+  "volume": "171",
+  "issue": "6",
+  "page": "674-677",
+  "authors": [
+   "Westreich D",
+   "Cole SR"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "20139125"
+ },
+ "petersen2012": {
+  "doi": "10.1177/0962280210386207",
+  "title": "Diagnosing and responding to violations in the positivity assumption",
+  "journal": "Statistical Methods in Medical Research",
+  "year": 2010,
+  "volume": "21",
+  "issue": "1",
+  "page": "31-54",
+  "authors": [
+   "Petersen ML",
+   "Porter KE",
+   "Gruber S",
+   "Wang Y",
+   "van der Laan MJ"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "21030422"
+ },
+ "king2006": {
+  "doi": "10.1093/pan/mpj004",
+  "title": "The Dangers of Extreme Counterfactuals",
+  "journal": "Political Analysis",
+  "year": 2006,
+  "volume": "14",
+  "issue": "2",
+  "page": "131-159",
+  "authors": [
+   "King G",
+   "Zeng L"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "dahabreh2020": {
+  "doi": "10.1002/sim.8426",
+  "title": "Extending inferences from a randomized trial to a new target population",
+  "journal": "Statistics in Medicine",
+  "year": 2020,
+  "volume": "39",
+  "issue": "14",
+  "page": "1999-2014",
+  "authors": [
+   "Dahabreh IJ",
+   "Robertson SE",
+   "Steingrimsson JA",
+   "Stuart EA",
+   "Hern\u00e1n MA"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "32253789"
+ },
+ "stuart2011": {
+  "doi": "10.1111/j.1467-985X.2010.00673.x",
+  "title": "The Use of Propensity Scores to Assess the Generalizability of Results from Randomized Trials",
+  "journal": "Journal of the Royal Statistical Society Series A: Statistics in Society",
+  "year": 2010,
+  "volume": "174",
+  "issue": "2",
+  "page": "369-386",
+  "authors": [
+   "Stuart EA",
+   "Cole SR",
+   "Bradshaw CP",
+   "Leaf PJ"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "24926156"
+ },
+ "tipton2013": {
+  "doi": "10.3102/1076998612441947",
+  "title": "Improving Generalizations From Experiments Using Propensity Score Subclassification",
+  "journal": "Journal of Educational and Behavioral Statistics",
+  "year": 2013,
+  "volume": "38",
+  "issue": "3",
+  "page": "239-266",
+  "authors": [
+   "Tipton E"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "berkey1995": {
+  "doi": "10.1002/sim.4780140406",
+  "title": "A random\u2010effects regression model for meta\u2010analysis",
+  "journal": "Statistics in Medicine",
+  "year": 1995,
+  "volume": "14",
+  "issue": "4",
+  "page": "395-411",
+  "authors": [
+   "Berkey CS",
+   "Hoaglin DC",
+   "Mosteller F",
+   "Colditz GA"
+  ],
+  "kw_ok": false,
+  "crossref": "resolved",
+  "pmid": "7746979"
+ },
+ "thompson2002": {
+  "doi": "10.1002/sim.1187",
+  "title": "How should meta\u2010regression analyses be undertaken and interpreted?",
+  "journal": "Statistics in Medicine",
+  "year": 2002,
+  "volume": "21",
+  "issue": "11",
+  "page": "1559-1573",
+  "authors": [
+   "Thompson SG",
+   "Higgins JPT"
+  ],
+  "kw_ok": false,
+  "crossref": "resolved",
+  "pmid": "12111920"
+ },
+ "colditz1994": {
+  "doi": "10.1001/jama.1994.03510330076038",
+  "title": "Efficacy of BCG Vaccine in the Prevention of Tuberculosis",
+  "journal": "JAMA",
+  "year": 1994,
+  "volume": "271",
+  "issue": "9",
+  "page": "698",
+  "authors": [
+   "Colditz GA"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "bangertdrowns2004": {
+  "doi": "10.3102/00346543074001029",
+  "title": "The Effects of School-Based Writing-to-Learn Interventions on Academic Achievement: A Meta-Analysis",
+  "journal": "Review of Educational Research",
+  "year": 2004,
+  "volume": "74",
+  "issue": "1",
+  "page": "29-58",
+  "authors": [
+   "Bangert-Drowns RL",
+   "Hurley MM",
+   "Wilkinson B"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "kalaian1996": {
+  "doi": "10.1037/1082-989X.1.3.227",
+  "title": "A multivariate mixed linear model for meta-analysis.",
+  "journal": "Psychological Methods",
+  "year": 1996,
+  "volume": "1",
+  "issue": "3",
+  "page": "227-235",
+  "authors": [
+   "Kalaian HA",
+   "Raudenbush SW"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "tannersmith2016": {
+  "doi": "10.1007/s40865-016-0026-5",
+  "title": "Handling Complex Meta-analytic Data Structures Using Robust Variance Estimates: a Tutorial in R",
+  "journal": "Journal of Developmental and Life-Course Criminology",
+  "year": 2016,
+  "volume": "2",
+  "issue": "1",
+  "page": "85-112",
+  "authors": [
+   "Tanner-Smith EE",
+   "Tipton E",
+   "Polanin JR"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": null
+ },
+ "transp_wo_pos": {
+  "doi": "10.1097/ede.0000000000001677",
+  "title": "Transportability Without Positivity: A Synthesis of Statistical and Simulation Modeling",
+  "journal": "Epidemiology",
+  "year": 2023,
+  "volume": "35",
+  "issue": "1",
+  "page": "23-31",
+  "authors": [
+   "Zivich PN",
+   "Edwards JK",
+   "Lofgren ET",
+   "Cole SR",
+   "Shook-Sa BE",
+   "Lessler J"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "37757864"
+ },
+ "synth_est": {
+  "doi": "10.1093/jrsssa/qnae084",
+  "title": "Synthesis estimators for transportability with positivity violations by a continuous covariate",
+  "journal": "Journal of the Royal Statistical Society Series A: Statistics in Society",
+  "year": 2024,
+  "volume": "188",
+  "issue": "1",
+  "page": "158-180",
+  "authors": [
+   "Zivich PN",
+   "Edwards JK",
+   "Shook-Sa BE",
+   "Lofgren ET",
+   "Lessler J",
+   "Cole SR"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "39810877"
+ },
+ "nearviol": {
+  "doi": "10.1002/bimj.202000323",
+  "title": "Causal inference in case of near\u2010violation of positivity: comparison of methods",
+  "journal": "Biometrical Journal",
+  "year": 2022,
+  "volume": "64",
+  "issue": "8",
+  "page": "1389-1403",
+  "authors": [
+   "L\u00e9ger M",
+   "Chatton A",
+   "Le Borgne F",
+   "Pirracchio R",
+   "Lasocki S",
+   "Foucher Y"
+  ],
+  "kw_ok": false,
+  "crossref": "resolved",
+  "pmid": "34993990"
+ },
+ "overlapw": {
+  "doi": "10.1002/bimj.202300156",
+  "title": "Causal inference in the absence of positivity: The role of overlap weights",
+  "journal": "Biometrical Journal",
+  "year": 2024,
+  "volume": "66",
+  "issue": "4",
+  "page": null,
+  "authors": [
+   "Matsouaka RA",
+   "Zhou Y"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "38847059"
+ },
+ "tnma": {
+  "doi": "10.1097/ede.0000000000000475",
+  "title": "Transportability in Network Meta-analysis",
+  "journal": "Epidemiology",
+  "year": 2016,
+  "volume": "27",
+  "issue": "4",
+  "page": "556-561",
+  "authors": [
+   "Kabali C",
+   "Ghazipura M"
+  ],
+  "kw_ok": true,
+  "crossref": "resolved",
+  "pmid": "26963292"
+ }
+}

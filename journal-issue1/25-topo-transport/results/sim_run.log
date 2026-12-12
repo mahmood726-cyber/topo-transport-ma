@@ -1,0 +1,10 @@
+cell 0 ('blob', 0.0, 20) done in 97s -> cell_00.csv
+cell 1 ('clusters', 0.0, 20) done in 90s -> cell_01.csv
+cell 2 ('annulus', 0.3, 20) done in 111s -> cell_02.csv
+cell 3 ('annulus', 0.5, 20) done in 107s -> cell_03.csv
+cell 4 ('annulus', 0.7, 20) done in 108s -> cell_04.csv
+cell 5 ('blob', 0.0, 40) done in 166s -> cell_05.csv
+cell 6 ('clusters', 0.0, 40) done in 141s -> cell_06.csv
+cell 7 ('annulus', 0.3, 40) done in 144s -> cell_07.csv
+cell 8 ('annulus', 0.5, 40) done in 140s -> cell_08.csv
+cell 9 ('annulus', 0.7, 40) done in 144s -> cell_09.csv

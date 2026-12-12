@@ -1,0 +1,10 @@
+== test_transport
+.........                                                                [100%]
+== test_homology
+  See https://docs.pytest.org/en/stable/deprecations.html#pytest-importorskip-default-behavior-regarding-importerror
+    gudhi = pytest.importorskip("gudhi")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+== test_support
+..== test_integration
+.

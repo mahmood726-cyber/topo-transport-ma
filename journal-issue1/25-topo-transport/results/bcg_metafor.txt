@@ -1,0 +1,2 @@
+ablat: intercept 0.25146 slope -0.02910 tau2 0.07635
+ablat+logbr: -0.63375 -0.01974 -0.13839 tau2 0.12395

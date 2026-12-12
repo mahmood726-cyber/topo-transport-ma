@@ -1,0 +1,24 @@
+{
+ "n_rows": 463,
+ "grade_counts": {
+  "SILVER": 205,
+  "GOLD": 171,
+  "BRONZE": 81,
+  "NONE": 6
+ },
+ "pairs_with_confirmed_hole_full_cloud": [
+  "dat.tannersmith2016:aget1xpropmale"
+ ],
+ "loso_folds_with_confirmed_hole": 15,
+ "loso_folds": 175,
+ "GAP_targets": 0,
+ "M3_minus_pass_z2_boot_ci": [
+  -0.2174483155255127,
+  1.1271346309581252
+ ],
+ "M3_minus_pass_cov_boot_ci": [
+  -0.1282051282051282,
+  0.0042102750190985945
+ ],
+ "n_boot_ok": 2000
+}

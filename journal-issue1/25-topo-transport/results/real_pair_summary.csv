@@ -1,0 +1,7 @@
+pair,n_rows,n_clusters,n_unique_points,n_h1,n_h1_confirmed,c_alpha,n_subpop,max_h1_persistence
+dat.bangertdrowns2004:yearxlength,46,46,39,5,0,0.07724690437316895,3,0.1544938087463379
+dat.kalaian1996:yearxhrs,65,65,27,3,0,0.055550067126750924,1,0.07704603672027588
+dat.tannersmith2016:aget1xaget2,113,17,20,0,0,0.0,1,0.0
+dat.tannersmith2016:aget1xpropmale,113,17,26,9,1,0.06447625160217285,25,0.152144193649292
+dat.tannersmith2016:aget2xpropmale,113,17,26,7,0,0.1391142874956131,3,0.17330121994018555
+bcg_worked:ablatxlogbr,13,13,13,0,0,0.041981953382491964,1,0.0

@@ -1,0 +1,101 @@
+PLAN (written BEFORE any simulation or real-data analysis was run)
+Written: 9 December 2026, 16:40 (PC clock, bash `date`). Author of plan: AI agent (Claude), for the owner.
+Study: topological positivity certificate for transported meta-analysis (package topotransport 0.1.0,
+source C:\Projects\topo-transport-ma, commit 56522b7, read-only; a copy is used).
+
+WHAT WAS DONE BEFORE THIS PLAN (so that nothing is hidden)
+- Read SPEC.md, support.py, transport.py, simulate.py, datasets.py (code only; nothing was executed).
+- Scout C (earlier session) re-fitted BCG against metafor and ran the package unit tests. GUDHI could not be imported.
+- Nothing else has been run. The simulation design below has NOT been tuned on any output.
+
+AIMS
+A1. Does the topological certificate detect transport targets that lack support (positivity violated by design)
+    better than (a) no check, (b) a convex-hull check, (c) a non-topological nearest-neighbour-distance check?
+A2. Does passing/failing the check change bias and coverage of the transported estimate?
+A3. On real meta-analyses (open data), how often does a real effect-modifier cloud contain a confirmed H1 hole,
+    and does the flag predict worse out-of-study prediction (leave-one-study-out)?
+A4. Validate the homology engine independently (ripser and/or gudhi in a scratch venv; shapes with known Betti numbers).
+
+(a) SIMULATION, ADEMP
+Data-generating mechanisms (2 effect modifiers, k studies; k in {20, 40}):
+ D1 "blob":    study modifiers uniform on the disc of radius 1.
+ D2 "annulus": study modifiers uniform (area) on an annulus, outer radius 1, inner radius rho in {0.3, 0.5, 0.7}.
+ D3 "clusters" (extra, expected to be a failure case for H1): two discs of radius 0.3 with centres (-1,0),(1,0).
+ Effect surface (true CATE) tau(x) = 0.30 + 0.20*x1 - 0.10*x2 + gamma*(x1^2 + x2^2), gamma in {0 (linear, model correct),
+ 0.30 (curved, model misspecified)}.
+ Study effects y_i = tau(x_i) + u_i + e_i; u_i ~ N(0, 0.02); e_i ~ N(0, v_i), v_i ~ U(0.01, 0.05).
+ Estimator: the package's REML meta-regression (linear in x) and Wald 95% interval (as in the package).
+Targets per replicate (each is a single modifier profile x*; truth = tau(x*)):
+ SAFE (label 0): a fresh draw from the study distribution (D1,D2,D3).
+ OUT (label 1): outside the hull: radius 1.5 or 2.0 (D1,D2) at random angle; for D3 at (+/-2.2, 0) ... (random side).
+ HOLE (label 1; D2 only): uniform in the disc of radius 0.8*rho around the origin (inside the hull, in the empty centre).
+ GAP0 (label 1; D3 only): uniform in the box [-0.4,0.4] x [-0.2,0.2] between the clusters (inside the hull, empty).
+ "Unsafe" = the target density of the study distribution is zero there (positivity violated by design). This is definitional.
+ A secondary label "materially biased" = |bias of the transported estimate| > 0.10 is also reported.
+Methods compared (each yields pass/flag):
+ M0 no check (never flags).
+ M1 convex-hull check (flag if outside the hull of the study modifiers).
+ M2 hull OR nearest-neighbour-distance check: flag if outside hull or d_nn(x*) > r_body (max edge of the minimum spanning tree).
+    This is the NON-topological ablation (uses no persistent homology).
+ M3 package certificate: flag unless grade in {GOLD, SILVER} (uses bootstrap-gated H1 holes, 100 bootstrap resamples if time allows,
+    else 50; the number used is reported). Reproduced inside the script from the package's own functions.
+ M4 hole-only gate: flag if a confirmed H1 hole exists AND target is in the hull and d_nn > r_body (= the GAP rule alone).
+Performance measures (per scenario cell, with Monte Carlo SE): sensitivity (flag among unsafe targets) and specificity
+ (pass among safe targets), by target type; bias, empirical SE/RMSE and 95% interval coverage of the transported estimate among
+ targets that PASS and that are FLAGGED, for each method; the same for M0 (all targets).
+Replicates: 500 per cell (cells: 3 DGM variants incl. rho x 2 k x 2 gamma = (1 + 3 + 1) x 2 x 2 = 20 cells). Fixed seeds (cell index, replicate).
+ If compute is too slow, replicates are reduced to 200 and this is reported; the reduction is decided only on timing, not on results.
+ Two worker processes at most. Per-cell results saved so a run can restart.
+Pre-specified expectations (what would count against the method):
+ E1 M2 will perform about the same as M3 in D2 (hole detection needs no topology) -> topology adds nothing over NN distance.
+ E2 In D1, M3 = M1 up to the NN-distance rule.
+ E3 In D3 (cluster gap), M3 misses the gap (no H1 hole) unless d_nn > r_body.
+ E4 With gamma = 0 no check improves bias or coverage (the model is right); flagged targets are false alarms for estimation.
+ E5 With k = 20 the bootstrap significance gate is under-powered for small holes (rho = 0.3).
+ Results are reported whatever they are, including if the method adds nothing.
+
+(a') HOMOLOGY ENGINE VALIDATION (A4)
+ Scratch venv (not the system Python). Try pip install of gudhi, ripser, persim. If an install fails or the DLL is blocked, say so.
+ Compare package diagrams (H0, H1) with the reference engine on random clouds (n = 8..40, d = 2,3): bottleneck distance of
+ diagrams and equality of sorted lists. Shapes with known Betti numbers: circle (b1=1), two clusters (b0=2 at a scale),
+ noisy circle, torus sample (b1=2 in a point cloud in R^3, k large), plain square lattice (H1 = [1, sqrt2] as in the package test).
+ If no external engine is installable: checks on those shapes only, and the paper says GUDHI/ripser parity was NOT reproduced.
+
+(b) REAL DATA (A3)
+ Source: datasets distributed in the R package metafor (GPL >= 2 licence; confirm in DESCRIPTION), plus BCG as the worked example.
+ Eligibility rule, mechanical and set before looking: a metafor dataset with columns yi and vi, >= 20 non-missing studies, and
+ >= 2 numeric moderator columns (>= 8 distinct values, <= 10% missing, not an id/size/outcome column, as coded in the script's
+ exclusion list, which is saved with the results). All pairs of eligible moderators, standardised to unit SD, studies with complete data.
+ Per pair: count confirmed H1 holes (bootstrap-gated), subpopulations, and leave-one-study-out (LOSO): each study's modifiers are the target;
+ fit on the other studies; grade the target with the certificate; standardised prediction error z = (y_i - pred)/sqrt(v_i + tau2_hat + se_pred^2).
+ Compare |z| and coverage of the 95% prediction interval between flagged and passed targets (M1, M2, M3), pooled over pairs,
+ with cluster-robust (by dataset) intervals via dataset-level bootstrap.
+ Also: the BCG worked example (latitude, log baseline risk) from counts, with the metafor REML cross-check run in R.
+ If fewer than 5 datasets qualify, or no hole is confirmed anywhere, the paper says so and that is the finding.
+ No simulated data are used as the real example.
+
+(c) NOVELTY
+ PubMed, CrossRef and arXiv searches, queries and counts logged to results\novelty_search_log.md; references resolved by script.
+
+RULES FOR THE RUN
+ <= 2 worker processes; logged; restartable; no background jobs left; no pushes; ports 8012/8013/8321 not used; WSL not touched.
+
+AMENDMENT 1 - 9 December 2026, 16:42 (PC clock; before any hole count or leave-one-study-out result existed)
+The mechanical eligibility pass (01_extract_real.R, first version) let identifier, size and outcome-derived columns through
+(e.g. or, or.lb, or.ub, cases, district, school, article, studyid, Red_M, Control_M, Control_Attractiveness, n_sz, n_hc, Red_N).
+After reading only column names and the metadat help pages, the exclusion list was extended to name these columns explicitly
+(identifiers, sample sizes, outcome summaries). Datasets with k > 150 (dat.mccurdy2020, 1,653 rows, multilevel) are excluded for
+compute reasons. This is a post-hoc refinement of a rule set before seeing any analysis result; it is disclosed in the paper.
+Datasets with dependent effects (several rows per study, e.g. dat.tannersmith2016) are kept and flagged as such.
+
+AMENDMENT 2 - 9 December 2026, 16:48 (PC clock; still before any simulation or real-data result)
+(i) Homology validation outcome: ripser and persim installed in a scratch venv and work; GUDHI installs but its DLL is blocked by
+    Windows Application Control, so GUDHI parity cannot be reproduced here. Package vs ripser is validated (results/homology_validation.json).
+(ii) Because ripser agrees with the package engine to float32 precision, the simulation and the real-data leave-one-study-out use ripser
+    (and persim for the bottleneck distance) for the bootstrap hole test, with the algorithm of support.significant_holes unchanged
+    (bootstrap resample, bottleneck distance, 95% quantile, persistence > 2 c). Equivalence with the package function is checked by script 04.
+(iii) Read of support.py before running: a target with d_nn > r_body is graded GAP or NONE, both "not supported", so pass/fail of M3 does not depend on
+    the persistent homology at all (only the label GAP vs NONE does). This is a structural property of the decision rule, noted before any run;
+    the simulation measures it rather than assumes it (agreement of M2 and M3; sensitivity of the GAP label M4).
+(iv) Real-data LOSO leaves out all rows of the same study (cluster column) where a study identifier exists (dat.tannersmith2016).
+(v) k=40 with 100 bootstraps costs 35 s per cloud with the package's pure-python engine, which is why ripser is used for the run.
