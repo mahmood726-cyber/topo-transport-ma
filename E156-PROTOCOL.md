@@ -7,6 +7,8 @@
   grade (GOLD / SILVER / BRONZE / GAP / NONE).
 - **Dashboard:** `docs/index.html` (offline, self-auditing)
 
+**Correction (12 December 2026):** the body below overstates two points. In a later simulation (`journal-issue1/25-topo-transport/`) the certificate flagged 12.2% of targets in an empty region inside the convex hull, the same as a nearest-neighbour distance rule without topology. GUDHI agreement is tested on 8 random 2-D clouds of 16 points. The body is kept as first written.
+
 ## Body (7 sentences, single paragraph)
 
 When a meta-analysis is generalized to a target population, does that population

@@ -10,6 +10,15 @@ homology of the effect-modifier space** and uses it as the positivity diagnostic
 catching targets that fall in a **hole** of the evidence base — a case a convex-hull
 overlap check waves through as "supported."
 
+## Correction (12 December 2026): what hole detection does and does not do
+
+Earlier text implied that the certificate reliably catches targets in a hole that a convex-hull check misses, beyond what simpler checks do. A later simulation (`journal-issue1/25-topo-transport/`, 500 replicates per cell, 20 or 40 studies) does not support that:
+
+- Targets in an empty region inside the hull (12,000): the hull flagged 0.07% (8), the certificate 12.2% (1,469), the GAP label 0.9% (108).
+- A nearest-neighbour distance rule with no topology flagged the same 12.2%. Across 46,000 targets the certificate flagged none that this rule passed.
+
+So in these simulations persistent homology changed the label, not the decision, and most targets in holes were not flagged. The donut example below is one favourable case. The interactive capsule shows that case too.
+
 ## What's novel
 
 Two well-developed ideas are bridged here for the first time:
@@ -52,12 +61,16 @@ hole, so transport there is unjustified.
 
 Everything is checked against independent oracles and known truth:
 
-- Persistent homology matches **GUDHI** to machine precision (bottleneck = 0)
-  across random clouds; the unit square gives the hand-computable H1 `[1, √2]`.
+- Persistent homology agrees with **GUDHI** on 8 random 2-D clouds of 16 points
+  (finite H0 deaths and H1 diagram, tolerance 1e-9; `tests/test_homology.py`,
+  skipped if GUDHI cannot be imported); the unit square gives the hand-computable
+  H1 `[1, √2]`. The later evaluation could not load GUDHI on its machine and
+  compared with ripser instead (120 clouds, largest difference 1.2e-7).
 - Meta-regression reproduces **metafor** on the real BCG dataset to 4 decimals
   (latitude slope −0.0292, intercept 0.2515, τ² 0.0764) and **statsmodels** GLS
   on β and its covariance.
-- The donut simulation demonstrates the GAP case the convex hull misses.
+- The donut example demonstrates one GAP case the convex hull misses (see the
+  correction above for how rarely this happens in wider simulation).
 - Real 2D space (BCG latitude × log baseline risk, `bcg_modifier_cloud()`) runs
   end-to-end and correctly reports **no false hole** (connected evidence).
 

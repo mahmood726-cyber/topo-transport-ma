@@ -46,6 +46,7 @@
 <header>
   <h1>Topological Transportability for Meta-Analysis</h1>
   <p class="sub">When you transport a pooled effect to a new target population, positivity (overlap of effect-modifiers) is usually <em>assumed</em>. This capsule computes the <strong>persistent homology of the effect-modifier space</strong> and uses it as a geometry-aware positivity certificate &mdash; catching targets that fall in a <strong>hole</strong> of the evidence base, which a convex-hull check passes as &ldquo;supported.&rdquo; The transport estimate (effect-modifier meta-regression) and the topological support grade are independent layers.</p>
+  <p class="sub"><strong>Correction (12 December 2026):</strong> the example on this page is a favourable case. In a later simulation the certificate flagged 12.2% of targets in an empty region inside the convex hull (hull check 0.07%), the same as a nearest-neighbour distance rule without topology.</p>
 </header>
 <main>
 
@@ -111,7 +112,7 @@
 
 </main>
 <footer>
-  Engines (persistent homology, REML meta-regression, support certificate) are reimplemented here in JavaScript and re-validated live in the Self-audit panel above; the Python package validates the same engines against GUDHI and <code>metafor</code>/<code>statsmodels</code>. Offline, no external dependencies. &middot; Method &amp; code: topo-transport-ma.
+  Engines (persistent homology, REML meta-regression, support certificate) are reimplemented here in JavaScript and re-validated live in the Self-audit panel above; the Python package tests the same engines against GUDHI (8 random 2-D clouds) and <code>metafor</code>/<code>statsmodels</code>. Offline, no external dependencies. &middot; Method &amp; code: topo-transport-ma.
 </footer>
 
 <script>
