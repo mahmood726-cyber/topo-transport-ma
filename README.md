@@ -120,3 +120,13 @@ docs/index.html  self-auditing offline capsule
 ## License
 
 MIT.
+
+<!-- journal-issue1:start -->
+## Journal paper(s) from this project
+
+This project has journal paper work in [journal-issue1/](journal-issue1/README.md). Read it before starting new analysis or writing. Nothing is peer reviewed or accepted. Status on 16 December 2026:
+
+- `25-topo-transport`: DRAFT; claim does not survive; reserve only
+
+Portfolio target: 40 papers at PMC flagship quality.
+<!-- journal-issue1:end -->
